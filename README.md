@@ -18,6 +18,7 @@ Reusable helpers for running Godot training with W&B logging:
 ```python
 # In your project's train script:
 import sys
+
 sys.path.insert(0, os.path.expanduser("~/Projects/shared-evolve-utils"))
 from godot_wandb import launch_godot, write_config, wait_for_metrics, poll_metrics
 ```
